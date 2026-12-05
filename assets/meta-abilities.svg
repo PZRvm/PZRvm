@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="512" viewBox="0 0 780 512" role="img" aria-label="Meta-Ability Radar: Current Levels">
+  <defs>
+    <linearGradient id="radar-stroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#58a6ff" />
+      <stop offset="100%" stop-color="#bc8cff" />
+    </linearGradient>
+    <linearGradient id="radar-fill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#bc8cff" stop-opacity="0.10" />
+    </linearGradient>
+  </defs>
+
+  <!-- Card background -->
+  <rect x="1" y="1" width="778" height="510" rx="14" ry="14" fill="#0d1117" stroke="#30363d" stroke-width="1.5" />
+
+  <!-- Header -->
+  <text x="390" y="44" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="12" font-weight="600" letter-spacing="4" fill="#8b949e">META-ABILITY RADAR</text>
+  <text x="390" y="78" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="24" font-weight="700" fill="#e6edf3">Current Levels</text>
+
+  <!-- Concentric pentagon grid rings (20 / 40 / 60 / 80 / 100) -->
+  <polygon points="390.0,258.8 415.9,277.6 406.0,308.0 374.0,308.0 364.1,277.6" fill="none" stroke="#263041" stroke-width="1" />
+  <polygon points="390.0,231.6 441.7,269.2 422.0,330.0 358.0,330.0 338.3,269.2" fill="none" stroke="#263041" stroke-width="1" />
+  <polygon points="390.0,204.4 467.6,260.8 438.0,352.0 342.0,352.0 312.4,260.8" fill="none" stroke="#263041" stroke-width="1" />
+  <polygon points="390.0,177.2 493.5,252.4 454.0,374.0 326.0,374.0 286.5,252.4" fill="none" stroke="#263041" stroke-width="1" />
+  <polygon points="390.0,150.0 519.3,244.0 469.9,396.0 310.1,396.0 260.7,244.0" fill="none" stroke="#263041" stroke-width="1" />
+
+  <!-- Radial spokes -->
+  <line x1="390.0" y1="286.0" x2="390.0" y2="150.0" stroke="#263041" stroke-width="1" />
+  <line x1="390.0" y1="286.0" x2="519.3" y2="244.0" stroke="#263041" stroke-width="1" />
+  <line x1="390.0" y1="286.0" x2="469.9" y2="396.0" stroke="#263041" stroke-width="1" />
+  <line x1="390.0" y1="286.0" x2="310.1" y2="396.0" stroke="#263041" stroke-width="1" />
+  <line x1="390.0" y1="286.0" x2="260.7" y2="244.0" stroke="#263041" stroke-width="1" />
+
+  <!-- Scale numbers beside top axis -->
+  <text x="396.0" y="261.8" text-anchor="start" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="10" fill="#6e7681">20</text>
+  <text x="396.0" y="234.6" text-anchor="start" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="10" fill="#6e7681">40</text>
+  <text x="396.0" y="207.4" text-anchor="start" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="10" fill="#6e7681">60</text>
+  <text x="396.0" y="180.2" text-anchor="start" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="10" fill="#6e7681">80</text>
+  <text x="396.0" y="153.0" text-anchor="start" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="10" fill="#6e7681">100</text>
+
+  <!-- Data polygon -->
+  <polygon points="390.0,238.4 441.7,269.2 410.0,313.5 358.0,330.0 370.6,279.7" fill="url(#radar-fill)" stroke="url(#radar-stroke)" stroke-width="2.5" stroke-linejoin="round" />
+
+  <!-- Data vertices -->
+  <circle cx="390.0" cy="238.4" r="5" fill="#0d1117" stroke="#58a6ff" stroke-width="2.5" />
+  <circle cx="441.7" cy="269.2" r="5" fill="#0d1117" stroke="#79c0ff" stroke-width="2.5" />
+  <circle cx="410.0" cy="313.5" r="5" fill="#0d1117" stroke="#a393ff" stroke-width="2.5" />
+  <circle cx="358.0" cy="330.0" r="5" fill="#0d1117" stroke="#bc8cff" stroke-width="2.5" />
+  <circle cx="370.6" cy="279.7" r="5" fill="#0d1117" stroke="#79c0ff" stroke-width="2.5" />
+
+  <!-- Axis labels & percentages -->
+  <text x="390.0" y="114.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="16" font-weight="700" fill="#e6edf3">AI Tooling</text>
+  <text x="390.0" y="133.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="13" font-weight="700" fill="#58a6ff">35%</text>
+  <text x="539.3" y="240.0" text-anchor="start" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="16" font-weight="700" fill="#e6edf3">Full Stack</text>
+  <text x="539.3" y="259.0" text-anchor="start" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="13" font-weight="700" fill="#58a6ff">40%</text>
+  <text x="485.9" y="408.0" text-anchor="start" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="16" font-weight="700" fill="#e6edf3">Harness &amp; Infra</text>
+  <text x="485.9" y="427.0" text-anchor="start" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="13" font-weight="700" fill="#58a6ff">25%</text>
+  <text x="294.1" y="408.0" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="16" font-weight="700" fill="#e6edf3">Product &amp; Ship</text>
+  <text x="294.1" y="427.0" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="13" font-weight="700" fill="#58a6ff">40%</text>
+  <text x="240.7" y="240.0" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="16" font-weight="700" fill="#e6edf3">Open Source</text>
+  <text x="240.7" y="259.0" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="13" font-weight="700" fill="#58a6ff">15%</text>
+
+  <!-- Footer -->
+  <text x="390" y="482" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="12" fill="#8b949e">honest self-assessment · 2026-12 · scale 0–100</text>
+</svg>
