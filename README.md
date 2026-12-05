@@ -82,8 +82,8 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=PZRvm&show_icons=true&bg_color=0d1117&title_color=58a6ff&icon_color=79c0ff&text_color=c9d1d9&border_color=30363d" alt="PZRvm's GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PZRvm&layout=compact&bg_color=0d1117&title_color=58a6ff&icon_color=79c0ff&text_color=c9d1d9&border_color=30363d" alt="Top Languages" />
+<img height="165" src="./assets/github-stats.svg?v=1" alt="PZRvm's GitHub Stats" />
+<img height="165" src="./assets/top-langs.svg?v=1" alt="Top Languages" />
 <img height="165" src="https://streak-stats.demolab.com?user=PZRvm&background=0d1117&ring=58a6ff&fire=79c0ff&currStreakLabel=58a6ff&sideLabels=c9d1d9&currStreakNum=e6edf3&sideNums=e6edf3&dates=8b949e&border=30363d" alt="GitHub Streak" />
 
 </div>
