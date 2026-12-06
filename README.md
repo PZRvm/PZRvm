@@ -57,6 +57,7 @@
 | Project | Description | Stack | Stars |
 | :--- | :--- | :--- | :---: |
 | **[EasyFill](https://github.com/PZRvm/EasyFill)** | Smart desktop form-filling assistant for university students and faculty with traceable source grounding | `Electron` · `Flask` · `MySQL` · `Bailian` | [![Stars](https://img.shields.io/github/stars/PZRvm/EasyFill?style=social)](https://github.com/PZRvm/EasyFill/stargazers) |
+| **[teaching-agent](https://github.com/PZRvm/teaching-agent)** | Multi-agent classroom simulation system supporting Observer Mode (autonomous AI teacher & students) and interactive Teacher Mode | `Python` · `FastAPI` · `LangChain` · `React` | [![Stars](https://img.shields.io/github/stars/PZRvm/teaching-agent?style=social)](https://github.com/PZRvm/teaching-agent/stargazers) |
 
 ---
 
