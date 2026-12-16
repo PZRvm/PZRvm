@@ -1,6 +1,6 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=680&lines=CS+Undergrad+%C2%B7+Full-Stack+Developer+%C2%B7+AI+Agent+Builder)](https://github.com/PZRvm)
+[![CS Undergrad · Full-Stack Developer · AI Agent Builder](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&repeat=true&width=450&lines=CS+Undergrad;Full-Stack+Developer;AI+Agent+Builder)](https://github.com/PZRvm)
 
 **Zerui Pang** · Shanghai, China · [SSPU](https://www.sspu.edu.cn/)
 
