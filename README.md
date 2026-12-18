@@ -15,6 +15,7 @@
 - 🎓 CS undergraduate at **Shanghai Polytechnic University (SSPU)**, building full-stack web apps and cross-platform desktop tools.
 - 🤖 AI agent learner and **vibe coding** enthusiast — turning practical pain points into focused developer utilities.
 - 🌱 Currently diving deeper into **AI Agent Development** and **Harness Engineering** (tooling, evaluation, and reliable human-agent workflows).
+- <a href="https://www.credly.com/badges/9e2457ad-1fa5-4f92-b9c5-9d8f78a1ef5a/public_url"><img src="https://images.credly.com/images/92578d51-b808-47b2-90d4-b0baa96ce178/image.png" width="18" height="18" align="absmiddle" alt="WorldSkills Lyon 2024" /></a> Medallion for Excellence in **Web Technologies** at [WorldSkills Lyon 2024](https://www.credly.com/badges/9e2457ad-1fa5-4f92-b9c5-9d8f78a1ef5a/public_url).
 
 ---
 
@@ -95,5 +96,6 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-PZRvm-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PZRvm)
 [![SSPU](https://img.shields.io/badge/SSPU-Website-1F6FEB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.sspu.edu.cn/)
+[![WorldSkills 2024](https://img.shields.io/badge/WorldSkills_2024-Web_Technologies-D97706?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/badges/9e2457ad-1fa5-4f92-b9c5-9d8f78a1ef5a/public_url)
 
 </div>
