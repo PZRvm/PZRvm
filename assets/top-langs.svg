@@ -7,17 +7,17 @@
   <rect x="0.75" y="0.75" width="338.5" height="193.5" rx="8" ry="8" fill="#0d1117" stroke="#30363d" stroke-width="1.5" />
   <text x="24" y="34" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="16" font-weight="700" fill="#58a6ff">Most Used Languages</text>
   <g clip-path="url(#lang-bar-clip)">
-    <rect x="24.00" y="50" width="136.31" height="10" fill="#f1e05a" />
-    <rect x="160.31" y="50" width="115.83" height="10" fill="#3178c6" />
-    <rect x="276.14" y="50" width="30.12" height="10" fill="#3572A5" />
-    <rect x="306.26" y="50" width="6.41" height="10" fill="#e34c26" />
+    <rect x="24.00" y="50" width="136.51" height="10" fill="#f1e05a" />
+    <rect x="160.51" y="50" width="115.68" height="10" fill="#3178c6" />
+    <rect x="276.19" y="50" width="30.08" height="10" fill="#3572A5" />
+    <rect x="306.27" y="50" width="6.40" height="10" fill="#e34c26" />
     <rect x="312.67" y="50" width="2.21" height="10" fill="#663399" />
     <rect x="314.88" y="50" width="1.12" height="10" fill="#438eff" />
   </g>
   <circle cx="29" cy="82" r="5" fill="#f1e05a" />
-  <text x="40" y="86" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="12" fill="#c9d1d9">JavaScript <tspan fill="#8b949e">46.7%</tspan></text>
+  <text x="40" y="86" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="12" fill="#c9d1d9">JavaScript <tspan fill="#8b949e">46.8%</tspan></text>
   <circle cx="187" cy="82" r="5" fill="#3178c6" />
-  <text x="198" y="86" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="12" fill="#c9d1d9">TypeScript <tspan fill="#8b949e">39.7%</tspan></text>
+  <text x="198" y="86" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="12" fill="#c9d1d9">TypeScript <tspan fill="#8b949e">39.6%</tspan></text>
   <circle cx="29" cy="110" r="5" fill="#3572A5" />
   <text x="40" y="114" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="12" fill="#c9d1d9">Python <tspan fill="#8b949e">10.3%</tspan></text>
   <circle cx="187" cy="110" r="5" fill="#e34c26" />
@@ -26,5 +26,5 @@
   <text x="40" y="142" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="12" fill="#c9d1d9">CSS <tspan fill="#8b949e">0.8%</tspan></text>
   <circle cx="187" cy="138" r="5" fill="#438eff" />
   <text x="198" y="142" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="12" fill="#c9d1d9">Objective-C <tspan fill="#8b949e">0.4%</tspan></text>
-  <text x="24" y="176" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="10" fill="#6e7681">Updated 2026-12-19 UTC</text>
+  <text x="24" y="176" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="10" fill="#6e7681">Updated 2026-12-20 UTC</text>
 </svg>
