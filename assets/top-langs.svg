@@ -7,12 +7,12 @@
   <rect x="0.75" y="0.75" width="338.5" height="193.5" rx="8" ry="8" fill="#0d1117" stroke="#30363d" stroke-width="1.5" />
   <text x="24" y="34" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="16" font-weight="700" fill="#58a6ff">Most Used Languages</text>
   <g clip-path="url(#lang-bar-clip)">
-    <rect x="24.00" y="50" width="134.99" height="10" fill="#f1e05a" />
-    <rect x="158.99" y="50" width="114.29" height="10" fill="#3178c6" />
+    <rect x="24.00" y="50" width="135.01" height="10" fill="#f1e05a" />
+    <rect x="159.01" y="50" width="114.27" height="10" fill="#3178c6" />
     <rect x="273.28" y="50" width="32.66" height="10" fill="#3572A5" />
-    <rect x="305.94" y="50" width="6.59" height="10" fill="#e34c26" />
+    <rect x="305.95" y="50" width="6.59" height="10" fill="#e34c26" />
     <rect x="312.53" y="50" width="2.32" height="10" fill="#663399" />
-    <rect x="314.84" y="50" width="1.16" height="10" fill="#438eff" />
+    <rect x="314.85" y="50" width="1.15" height="10" fill="#438eff" />
   </g>
   <circle cx="29" cy="82" r="5" fill="#f1e05a" />
   <text x="40" y="86" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="12" fill="#c9d1d9">JavaScript <tspan fill="#8b949e">46.2%</tspan></text>
@@ -26,5 +26,5 @@
   <text x="40" y="142" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="12" fill="#c9d1d9">CSS <tspan fill="#8b949e">0.8%</tspan></text>
   <circle cx="187" cy="138" r="5" fill="#438eff" />
   <text x="198" y="142" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="12" fill="#c9d1d9">Objective-C <tspan fill="#8b949e">0.4%</tspan></text>
-  <text x="24" y="176" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="10" fill="#6e7681">Updated 2026-12-29 UTC</text>
+  <text x="24" y="176" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="10" fill="#6e7681">Updated 2026-12-30 UTC</text>
 </svg>
